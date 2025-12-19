@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AmgadTop1</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      color: #333;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    header {
+      background: #ffffff;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: relative;
+    }
+    header h1 {
+      margin: 0;
+      color: #2c7be5;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+    }
+    .theme-toggle {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      padding: 10px 15px;
+      cursor: pointer;
+      background-color: #2c7be5;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+    }
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+    .section {
+      background: #ffffff;
+      padding: 30px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+      transition: background 0.3s, color 0.3s;
+    }
+    .section h2 {
+      color: #2c7be5;
+      margin-bottom: 15px;
+    }
+    .btn {
+      display: inline-block;
+      background: #2c7be5;
+      color: #fff;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 6px;
+      margin-top: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #ffffff;
+      font-size: 14px;
+      color: #777;
+      transition: background 0.3s, color 0.3s;
+    }
+    .dark-mode {
+      background-color: #121212;
+      color: #f5f5f5;
+    }
+    .dark-mode header, .dark-mode .section, .dark-mode footer {
+      background-color: #1e1e1e;
+      color: #f5f5f5;
+    }
+    .dark-mode .btn, .dark-mode .theme-toggle {
+      background-color: #ff9800;
+      color: #000;
+    }
+  </style>
+</head>
+<body><header>
+  <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+  <h1>امجد موسي</h1>
+  <p>وهو راجل اعمال قد الدنيا والدنيا مش قده</p>
+</header><div class="container">
+  <div class="section">
+    <h2>تعريف</h2>
+    <p>موقع شخصي يظهر معلومات عن امجد موسي باللغتين العربية والإنجليزية.</p>
+  </div>
+</div><footer>
+  جميع الحقوق محفوظة © AmgadTop1 2025
+</footer><script>
+  function toggleTheme() {
+    document.body.classList.toggle('dark-mode');
+  }
+</script></body>
+</html>
